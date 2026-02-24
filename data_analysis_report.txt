@@ -1,0 +1,217 @@
+======================================================================
+ANÁLISE DETALHADA DOS DADOS - CHURN PREDICTION
+======================================================================
+
+======================================================================
+1. CHURN_2025.xlsx - Dados de Churn por Mês
+======================================================================
+
+Total de abas: 16
+Abas: ['VALIDAÇÃO DE DADOS', 'JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO ', 'JUNHO ', 'JULHO ', 'AGOSTO', 'SETEMBRO', 'OUTUBRO ', 'Out_sem DDoS', 'NOVEMBRO', 'NOVEMBRO_SEMDDOS', 'DEZEMBRO', 'DEZ_SEMDDOS']
+
+[VALIDAÇÃO DE DADOS]: 54 registros, 3 colunas
+  Colunas: ['André Rocha', 'Unnamed: 1', 'Unnamed: 2']
+
+[JANEIRO]: 1096 registros, 48 colunas
+  Colunas: ['Status', 'TIPO DESCONEXÃO ', 'Data da Retirada', 'Ticket', 'Cliente', 'ID', 'Contrato', 'Nome do Solicitante', 'LAST MILLE', 'Serviço', ' EM FIDELIDADE', ' VIGENCIA ATUAL', ' NOVA VIGÊNCIA (REVERTIDOS)', ' Ticket contrato', ' Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Unnamed: 21', 'Unnamed: 22', 'Unnamed: 23', 'Unnamed: 24', 'Unnamed: 25', 'Unnamed: 26', 'Unnamed: 27', 'Unnamed: 28', 'Unnamed: 29', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32', 'Unnamed: 33', 'Unnamed: 34', 'Unnamed: 35', 'Unnamed: 36', 'Unnamed: 37', 'Unnamed: 38', 'Unnamed: 39', 'Unnamed: 40', 'Unnamed: 41', 'Unnamed: 42', 'Unnamed: 43', 'Unnamed: 44', 'Unnamed: 45', 'Unnamed: 46', 'Unnamed: 47']
+
+[FEVEREIRO]: 51 registros, 26 colunas
+  Colunas: ['Status', 'Tipo desconexão', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'Chamados - últimos 3 meses', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Unnamed: 25']
+
+[MARÇO]: 54 registros, 25 colunas
+  Colunas: ['Status', 'Tipo desconexão', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Unnamed: 24']
+
+[ABRIL]: 63 registros, 24 colunas
+  Colunas: ['Status', 'TIPO DESCONEXÃO ', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'EM FIDELIDADE', 'VIGENCIA ATUAL', 'NOVA VIGÊNCIA (REVERTIDOS)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente']
+
+[MAIO ]: 80 registros, 30 colunas
+  Colunas: ['Status', 'Perda', 'Tipo desconexão', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Unnamed: 25', 'Unnamed: 26', 'Unnamed: 27', 'MOTIVO DE CANCELAMENTO', 'QTDE']
+
+[JUNHO ]: 151 registros, 33 colunas
+  Colunas: ['Status', 'Perda', 'Tipo desconexão', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'Tempo de Base', 'Localidade', 'LAST MILLE', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Unnamed: 25', 'Unnamed: 26', 'Unnamed: 27', 'Unnamed: 28', 'Unnamed: 29', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32']
+
+[JULHO ]: 86 registros, 30 colunas
+  Colunas: ['Status', 'Perda', 'TIPO DESCONEXÃO ', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'EM FIDELIDADE', 'VIGENCIA ATUAL', 'NOVA VIGÊNCIA (REVERTIDOS)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'Unnamed: 26', 'Unnamed: 27', 'MOTIVO', 'QTDE']
+
+[AGOSTO]: 118 registros, 39 colunas
+  Colunas: ['Status', 'Perda', 'Tipo desconexão', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'Last Mille', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'Unnamed: 26', 'Unnamed: 27', 'MOTIVO', 'QTDE', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32', 'Unnamed: 33', 'Unnamed: 34', 'Unnamed: 35', 'Unnamed: 36', 'Unnamed: 37', 'Unnamed: 38']
+
+[SETEMBRO]: 90 registros, 31 colunas
+  Colunas: ['Status', 'Perda', 'Tipo desconexão', 'Data da Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'Unnamed: 26', 'Unnamed: 27', 'Unnamed: 28', 'MOTIVO', 'QTDE']
+
+[OUTUBRO ]: 107 registros, 33 colunas
+  Colunas: ['CS', 'Status', 'Perda', 'TIPO DESCONEXÃO ', 'Data de Cancelamento e Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'EM FIDELIDADE', 'VIGENCIA ATUAL', 'NOVA VIGÊNCIA (REVERTIDOS)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'TRATATIVA - RETENÇÃO', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'Unnamed: 27', 'Unnamed: 28', 'MOTIVO', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32']
+
+[Out_sem DDoS]: 99 registros, 33 colunas
+  Colunas: ['CS', 'Status', 'Perda', 'TIPO DESCONEXÃO ', 'Data de Cancelamento e Retirada', 'Ticket', 'Cliente', 'CNPJ', 'LAST MILLE', 'Tempo de Base', 'Localidade', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'EM FIDELIDADE', 'VIGENCIA ATUAL', 'NOVA VIGÊNCIA (REVERTIDOS)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'TRATATIVA - RETENÇÃO', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'Unnamed: 27', 'Unnamed: 28', 'MOTIVO', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32']
+
+[NOVEMBRO]: 146 registros, 33 colunas
+  Colunas: ['CS', 'Status', 'Perda', 'Tipo desconexão', 'Data de Cancelamento e Retirada', 'Ticket', 'Cliente', 'CNPJ', 'Tempo de Base', 'Localidade', 'LAST MILLE', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido) - REFIDELIZAÇÃO', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa de RETENÇÃO ', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'APONTAMENTO TAYARA', 'Unnamed: 28', 'Unnamed: 29', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32']
+
+[NOVEMBRO_SEMDDOS]: 124 registros, 33 colunas
+  Colunas: ['CS', 'Status', 'Perda', 'Tipo desconexão', 'Data de Cancelamento e Retirada', 'Ticket', 'Cliente', 'CNPJ', 'Tempo de Base', 'Localidade', 'LAST MILLE', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido) - REFIDELIZAÇÃO', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa de RETENÇÃO ', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'APONTAMENTO TAYARA', 'Unnamed: 28', 'Unnamed: 29', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32']
+
+[DEZEMBRO]: 116 registros, 40 colunas
+  Colunas: ['CS', 'Status', 'Perda', 'Tipo desconexão', ' Data de Cancelamento e Retirada', 'Ticket', 'Cliente', 'CNPJ', 'Tempo de Base', 'Localidade', 'LAST MILLE', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'APONTAMENTO TAYARA', 'Unnamed: 28', 'Unnamed: 29', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32', 'Unnamed: 33', 'Unnamed: 34', 'Unnamed: 35', 'Unnamed: 36', 'Unnamed: 37', 'Unnamed: 38', 'Unnamed: 39']
+
+[DEZ_SEMDDOS]: 102 registros, 40 colunas
+  Colunas: ['MD', 'Status', 'Perda', 'Tipo desconexão', ' Data de Cancelamento e Retirada', 'Ticket', 'Cliente', 'CNPJ', 'Tempo de Base', 'Localidade', 'LAST MILLE', 'ID', 'Contrato', 'Nome do Solicitante', 'Serviço', 'Em fidelidade', 'Vigência Atual', 'Nova vigência (revertido)', 'Ticket contrato', 'Ticket cancelado ($)', 'Pro rata / Dias ', ' Multa Recisória ', 'Tratativa', 'Motivo resumido ', 'Motivo detalhado ', 'Tipo Cliente', 'Carteira', 'APONTAMENTO TAYARA', 'Unnamed: 28', 'Unnamed: 29', 'Unnamed: 30', 'Unnamed: 31', 'Unnamed: 32', 'Unnamed: 33', 'Unnamed: 34', 'Unnamed: 35', 'Unnamed: 36', 'Unnamed: 37', 'Unnamed: 38', 'Unnamed: 39']
+
+
+TOTAL DE CHURNS 2025: 2483
+
+
+======================================================================
+2. Conexoes_Alan.xls - Dados de Conexões
+======================================================================
+
+Linhas: 605
+Colunas: 31
+Lista de colunas:
+  - CÃ³digo da ConexÃ£o
+  - CÃ³digo do Contrato
+  - DescriÃ§Ã£o do Contrato
+  - Nome do Cliente
+  - CÃ³digo do ServiÃ§o
+  - ServiÃ§o
+  - CÃ³d. Item de Contrato
+  - Concentrador
+  - CÃ³digo do Ponto de Acesso
+  - Ponto de Acesso
+  - CÃ³digo do IP
+  - IP
+  - CEP
+  - NÃºmero
+  - Bairro
+  - Rua
+  - Cidade
+  - Estado
+  - Latitude
+  - Longitude
+  - CÃ³digo da Etiqueta
+  - Etiqueta
+  - Tipo de ConexÃ£o
+  - Complemento
+  - Ativo
+  - Tipo de IP
+  - Porta API
+  - Data CriaÃ§Ã£o
+  - Data ModificaÃ§Ã£o
+  - Cidade do Cliente
+  - Bairro do Cliente
+
+Amostra (3 primeiras linhas):
+   CÃ³digo da ConexÃ£o  CÃ³digo do Contrato                                                                      DescriÃ§Ã£o do Contrato                                  Nome do Cliente CÃ³digo do ServiÃ§o                        ServiÃ§o  CÃ³d. Item de Contrato        Concentrador  CÃ³digo do Ponto de Acesso           Ponto de Acesso  CÃ³digo do IP  IP       CEP NÃºmero                Bairro                             Rua    Cidade Estado      Latitude     Longitude  CÃ³digo da Etiqueta                   Etiqueta  Tipo de ConexÃ£o                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Complemento Ativo  Tipo de IP  Porta API Data CriaÃ§Ã£o Data ModificaÃ§Ã£o Cidade do Cliente     Bairro do Cliente
+0                 6804                 7706  Contrato 7706 - Contratos BRA (36 Meses) - DIMEN DIAGNOSTICO MEDICO NUCLEAR INDAIATUBA LTDA  DIMEN DIAGNOSTICO MEDICO NUCLEAR SAO PAULO LTDA                 438  BOX LINK DEDICADO FULL 100Mbps                   37048  C-BR-VIN-ACT-CE-04                        72.0  AC-BR-CAS-OVE-DM4-AGG-01            NaN NaN  13010142    1717                Centro       Avenida Benjamin Constant  Campinas     SP -2.290123e+15 -4.705583e+14                16731   BOX LINK IP FULL 100Mbps                 1  PRODUTO: BOX LINK IP FULLID: BQNRBT59BANDA: 100Mbps#############################DADOS DO CIRCUITO:ROUTER/CONCENTRADOR: RN-05/CE-06INTERFACE: VRF-CLIENTESVSI: N/APE: M-BR-CAS-OVE-AGG-03INTERFACE: Te0/0/9VLAN: 2188SWITCH POP: AC-BR-CAS-OVE-DM4-AGG-01INTERFACE: eth1/7VLAN: 2188IP CPE: 10.55.70.174MODELO: DmSwitch 2104G2SERIAL: 7031222MODO: BRIDGEINTERFACE CLIENTE: P05FAIL-OVER: N/AObservaÃ§Ã£o:#############################DETALHES IP PARA NAVEGAÃ‡ÃƒO:IP PARA USO DO CLIENTE: 186.209.48.230GATEWAY: 186.209.48.229REDE: 255.255.255.252#############################DADOS DO CLIENTE:CONTRATO: 7706CLIENTE: DIMEN DIAGNOSTICO MEDICO NUCLEAR SAO PAULO LTDANOME DO CONTATO: NAYLSONTELEFONE: (19) 3733-2000EMAIL: NAYLSON.RODRIGUES@DIMEN.COM.BRENDEREÃ‡O: AVENIDA BENJAMIN CONSTANT, CENTRO, 1717 - CAMPINAS - SP - CEP: 13010-142GERENTE COMERCIAL: CLEISSON JARDIM#############################################Murilo M. Stenico - 30/10/25   Sim           2        NaN     2025-09-19                NaT        SÃ£o Paulo          Vila Mariana
+1                 7057                 7916                        Contrato 7916 - Contratos BRA (36 Meses) - MULTIFITAS EMBALAGENS LTDA                       MULTIFITAS EMBALAGENS LTDA                 500       BOX VOZ CONSUMO FIXO FLEX                   38722                 NaN                         NaN                       NaN            NaN NaN  13279411     641                Macuco  Estrada Municipal MÃ¡rio Covas  Valinhos     SP -2.298687e+15 -4.704548e+16                17204  BOX VOZ CONSUMO FIXO FLEX                 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            NaN   Sim           2        NaN     2025-11-07                NaT          Valinhos                Macuco
+2                 7019                 7874                  Contrato 7874 - Contratos BRA (12 Meses) - RESOLVE SOLUCOES INTEGRADAS LTDA                 RESOLVE SOLUCOES INTEGRADAS LTDA                 401  BOX LINK DEDICADO FLEX 200MBPS                   38458  C-BR-VIN-ACT-CE-04                        11.0      AC-BR-HOT-HTC-OLT-01            NaN NaN  13174130     153  Jardim SÃ£o Domingos      Rua JosÃ© Prestes da Silva   SumarÃ©     SP -2.284647e+15 -4.724105e+15                17121   BOX LINK IP FLEX 200MBPS                 1                              PRODUTO: BOX LINK IP FLEXID: 5V1VBV4XEBANDA: 200MB #############################DADOS DO CIRCUITO: ROUTER/CONCENTRADOR: RN05/CE06INTERFACE: VRF-CLIENTES PE: M-BR-HOT-HTC-AGG-01INTERFACE: XGE0/0/19VLAN: 1901 SWITCH POP: AC-BR-HOT-HTC-OLT-01INTERFACE: 1/1/16 onu 8VLAN: 1901 MODELO: DM986-100SERIAL: DACMED6535C0MAC: 18:81:ED:65:35:COMODO: BRIDGEINTERFACE CLIENTE: 1 ObservaÃ§Ã£o: #############################DETALHES IP PARA NAVEGAÃ‡ÃƒO: IP PARA USO DO CLIENTE: 177.124.143.254GATEWAY: 177.124.143.253REDE: 255.255.255.252 #############################DADOS DO CLIENTE: CONTRATO: 7874CLIENTE: RESOLVE SOLUCOES INTEGRADAS LTDANOME DO CONTATO: FERNADATELEFONE: (19) 99857-7551EMAIL: ADMFINANCEIRO@RESOLVEDOC.COM.BRENDEREÃ‡O: RUA JOSÃ‰ PRESTES DA SILVA, 153 JARDIM SÃƒO DOMINGOS - SUMARÃ‰/SP - CEP: 13174-130GERENTE COMERCIAL: PAMELLA JARDIM#############################Henrique X. Sousa - 06/11/2025   Sim           0        0.0     2025-10-30                NaT           SumarÃ©  Jardim SÃ£o Domingos
+
+======================================================================
+3. Base ativa_Alan.xls - Base de Clientes Ativos
+======================================================================
+
+Linhas: 5845
+Colunas: 23
+Lista de colunas:
+  - Cod. Cliente
+  - Cliente
+  - NÂº Contrato
+  - DescriÃ§Ã£o
+  - Tipo
+  - Dt. Cadastro
+  - VigÃªncia de
+  - Dt. TÃ©rm.
+  - Faturar de
+  - Faturar atÃ©
+  - Dia CobranÃ§a
+  - Valor
+  - PrÃ³x. Reajuste
+  - SituaÃ§Ã£o
+  - Status
+  - Dt. Cancelamento
+  - Motivo do Cancelamento
+  - Dt. AprovaÃ§Ã£o
+  - Dt. CriaÃ§Ã£o registro
+  - Bairro do Cliente
+  - Cidade do Cliente
+  - Dt. SuspensÃ£o
+  - Motivo da SuspensÃ£o
+
+Amostra (3 primeiras linhas):
+   Cod. Cliente                                          Cliente  NÂº Contrato                                                                                  DescriÃ§Ã£o                      Tipo Dt. Cadastro VigÃªncia de Dt. TÃ©rm. Faturar de Faturar atÃ©  Dia CobranÃ§a    Valor PrÃ³x. Reajuste SituaÃ§Ã£o    Status Dt. Cancelamento Motivo do Cancelamento Dt. AprovaÃ§Ã£o Dt. CriaÃ§Ã£o registro Bairro do Cliente       Cidade do Cliente  Dt. SuspensÃ£o  Motivo da SuspensÃ£o
+0           257                        Quality - ImplantaÃ§Ã£o 1          5155                                     Contrato 5155 - Contratos BRA (24 Meses) - QUALITY FIBER  Contratos BRA (24 Meses)   2024-04-15   2024-05-09 2026-09-16 2024-06-01   2026-09-16           10.0  1371.89      2026-05-01     Normal  Aprovado              NaT                    NaN      2024-06-01             2024-04-15         Batistini  SÃ£o Bernardo do Campo             NaN                   NaN
+1          9604             MINISTERIO DA AGRICULTURA E PECUARIA          4688                          Contrato 4688 - SUPERINTENDENCIA DE AGRICULTURA E PECUARIA - SFA/SP  Contratos BRA (36 Meses)   2024-02-05   2024-03-15 2027-02-05 2024-03-15   2027-02-05           10.0   316.44      2026-04-01     Normal  Aprovado              NaT                    NaN      2024-03-27             2024-02-05        Bela Vista              SÃ£o Paulo             NaN                   NaN
+2         12723  DIMEN DIAGNOSTICO MEDICO NUCLEAR SAO PAULO LTDA          7706  Contrato 7706 - Contratos BRA (36 Meses) - DIMEN DIAGNOSTICO MEDICO NUCLEAR INDAIATUBA LTDA  Contratos BRA (36 Meses)   2025-09-19   2025-10-30 2028-10-30 2025-12-01   2028-10-30           10.0   700.00      2026-10-30     Normal  Aprovado              NaT                    NaN      2025-10-31             2025-09-19      Vila Mariana              SÃ£o Paulo             NaN                   NaN
+
+======================================================================
+4. ESTATÍSTICAS DA BASE ATIVA
+======================================================================
+
+Distribuição por Cidade:
+Cidade do Cliente
+Campinas        1521
+Valinhos         720
+JundiaÃ­         571
+SÃ£o Paulo       527
+Piracicaba       281
+Vinhedo          193
+SumarÃ©          188
+PaulÃ­nia        130
+Itupeva          121
+HortolÃ¢ndia      81
+
+Distribuição por Tipo:
+Tipo
+Contratos BRA (36 Meses)                            2055
+Contratos BRA (24 Meses)                            1381
+Contratos BRA (12 Meses)                            1074
+Contratos BRA (36 Meses) - Last Mile                 262
+Contratos BRA (48 Meses)                             225
+Contratos BRA (24 Meses) - Last Mile                 169
+Contratos BRA (18 Meses)                             122
+Contratos BRA (12 Meses) - Last Mile                  83
+Contratos BRA (60 Meses)                              64
+Contratos BRA Permuta - SMF (36 Meses)                62
+Contratos BRA (48 Meses) - Last Mile                  50
+Contratos BRA Cortesia - Redundante (36 Meses)        46
+Contrato MÃ£e (Agrupamento)                           44
+Contratos BRA Cortesia - Redundante (24 Meses)        33
+Contratos BRA Cortesia - Redundante (12 Meses)        26
+Contratos BRA Cortesia - Cliente (36 Meses)           22
+Contratos BRA Cortesia - Redundante (18 Meses)        18
+Contratos BRA Cortesia - Cliente (12 Meses)           12
+Contratos BRA Cortesia - Repetidora (36 Meses)        12
+Contratos BRA Permuta - CMF (48 Meses)                10
+Contratos BRA Cortesia - Cliente (24 Meses)            8
+Contratos BRA (36 Meses) - Last Mile Cortesia          7
+Contratos BRA Permuta - SMF (12 Meses)                 6
+Contratos BRA Permuta - SMF (60 Meses)                 6
+Contratos BRA Permuta - SMF (24 Meses)                 5
+Contratos POC                                          4
+Contratos BRA (84 Meses)                               4
+Contratos BRA NOF (24 Meses)                           4
+Contratos BRA Cortesia - Repetidora (12 Meses)         4
+Contratos BRA (Evento)                                 3
+Contratos BRA (24 Meses) - Last Mile Cortesia          3
+Contratos BRA (06 Meses)                               3
+Contratos BRA Permuta - SMF (48 Meses)                 3
+Contratos BRA Cortesia - Repetidora (24 Meses)         3
+Contratos BRA Permuta - CMF (36 Meses)                 2
+Contratos BRA (18 Meses) - Last Mile                   2
+Contratos BRA Cortesia - Cliente (18 Meses)            2
+Contratos BRA (12 Meses) - Last Mile Cortesia          2
+Contratos BRA (22 Meses)                               1
+Contratos BRA Cortesia - Redundante (15 Meses)         1
+Contratos BRA Cortesia - FuncionÃ¡rio (36 Meses)       1
+Contratos BRA (15 Meses)                               1
+
+Análise de Valores (Valor):
+count     5845.000000
+mean       810.313328
+std       1331.475952
+min          0.000000
+25%        274.170000
+50%        500.000000
+75%        880.730000
+max      39353.490000
+

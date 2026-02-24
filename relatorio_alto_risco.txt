@@ -1,0 +1,41 @@
+================================================================================
+RELATORIO DE CLIENTES EM ALTO RISCO DE CHURN
+================================================================================
+
+Total de clientes em ALTO RISCO: 57
+Valor mensal total em risco: R$ 69,371.97
+Valor medio por cliente: R$ 1,217.05
+
+--- TOP 20 CLIENTES EM MAIOR RISCO ---
+Risco:  99.8% | SODEXO DO BRASIL COMERCIAL S.A.               | R$     549.09 | São Paulo
+Risco:  99.6% | EPI 360 INDUSTRIA, COMERCIO, IMPORTACAO, EXPO | R$     700.00 | Ribeirão Preto
+Risco:  98.9% | 55 TELECOM COMUNICACAO LTDA                   | R$   1,199.00 | São Paulo
+Risco:  98.8% | HIT TELECOMUNICAÇÕES LTDA                   | R$     306.83 | São Paulo
+Risco:  98.3% | COLORFLEX ESTAMPARIA LTDA                     | R$   1,053.20 | Nova Odessa
+Risco:  98.0% | Telefonica Brasil S.A.                        | R$     498.18 | São Paulo
+Risco:  97.2% | ARTFIX INDUSTRIA GRAFICA LTDA                 | R$     420.23 | Itupeva
+Risco:  96.9% | ASICS BRASIL DISTRIBUICAO E COMERCIO DE ARTIG | R$   2,299.40 | Extrema
+Risco:  96.4% | SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL   | R$   2,090.00 | Santos
+Risco:  96.3% | 55 TELECOM COMUNICACAO LTDA                   | R$     500.00 | São Paulo
+Risco:  96.3% | VITORIO BIM PARTICIPACOES LTDA                | R$     357.74 | Campinas
+Risco:  95.9% | CONTRAIL LOGISTICA S.A.                       | R$   1,424.81 | Santos
+Risco:  95.7% | GEOCAL MINERACOES LTDA                        | R$   2,127.39 | Santana de Parnaíba
+Risco:  95.5% | FABIO ROBERTO DA SILVA JUNIOR                 | R$     975.04 | Santa Bárbara d'Oeste
+Risco:  95.1% | WANDA BENTO DE MORAIS SILVA                   | R$   6,565.45 | Pouso Alegre
+Risco:  95.1% | PRIMI TECNOLOGIA LTDA                         | R$     491.71 | Santana de Parnaíba
+Risco:  94.5% | LR COMERCIO DE BRINQUEDOS E PRESENTES LTDA    | R$      98.83 | Campinas
+Risco:  93.6% | VITORIO BIM PARTICIPACOES LTDA                | R$     354.45 | Campinas
+Risco:  93.1% | CONTRAIL LOGISTICA S.A.                       | R$   1,567.99 | Santos
+Risco:  92.9% | Telefonica Brasil S.A.                        | R$     716.81 | São Paulo
+
+--- DISTRIBUICAO POR CIDADE ---
+São Paulo               :  15 clientes | Valor: R$    13,114.40
+Jaguariúna              :   7 clientes | Valor: R$    15,500.68
+Campinas                 :   7 clientes | Valor: R$     2,659.46
+Santos                   :   7 clientes | Valor: R$     7,219.54
+Rio Claro                :   3 clientes | Valor: R$     1,817.58
+Santana de Parnaíba     :   2 clientes | Valor: R$     2,619.10
+Nova Odessa              :   2 clientes | Valor: R$     2,003.20
+Santa Bárbara d'Oeste   :   2 clientes | Valor: R$     2,975.04
+Itupeva                  :   1 clientes | Valor: R$       420.23
+Ribeirão Preto          :   1 clientes | Valor: R$       700.00

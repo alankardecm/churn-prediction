@@ -1,0 +1,27 @@
+{
+  "data_treinamento": "2026-01-30 11:01:09",
+  "melhor_modelo": "XGBoost",
+  "metricas": {
+    "accuracy": 0.9580838323353293,
+    "f1_score": 0.5950413223140496,
+    "roc_auc": 0.8914723032069971,
+    "precision": 0.5,
+    "recall": 0.7346938775510204,
+    "specificity": 0.9678571428571429
+  },
+  "total_clientes": 5845,
+  "clientes_churn": 247,
+  "clientes_alto_risco": 57,
+  "top_features": [
+    "Tipo_Contrato_Cat",
+    "Cidade_Cat",
+    "Tipo_Contratos BRA (24 Meses)",
+    "Cidade_Ribeir\u00c3\u00a3o Preto",
+    "Cidade_Campinas",
+    "Prop_Conexoes_Ativas",
+    "Tipo_Contratos BRA (12 Meses)",
+    "Situacao_Bin",
+    "Tipo_Contratos BRA (24 Meses) - Last Mile",
+    "Cidade_Jundia\u00c3\u00ad"
+  ]
+}

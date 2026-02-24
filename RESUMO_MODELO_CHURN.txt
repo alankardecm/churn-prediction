@@ -1,0 +1,197 @@
+================================================================================
+SISTEMA DE PREDICAO DE CHURN - RESUMO EXECUTIVO
+================================================================================
+Data: 30 de Janeiro de 2026
+
+================================================================================
+1. RESULTADO DO MODELO
+================================================================================
+
+Modelo Selecionado: XGBoost (Gradient Boosting)
+
+METRICAS DE PERFORMANCE:
+------------------------
+Acuracia:           95.81%
+F1-Score:           59.50%
+ROC-AUC:            89.15%
+Precision (Churn):  50.00%
+Recall (Churn):     73.47%
+Specificity:        96.79%
+
+Interpretacao:
+- O modelo acerta 96% das predicoes gerais
+- Detecta 73% dos clientes que realmente vao churnar (Recall)
+- Quando diz que vai churnar, acerta 50% das vezes (Precision)
+- ROC-AUC de 89% indica excelente capacidade de discriminacao
+
+COMPARACAO DE MODELOS:
+----------------------
+Modelo               | Acuracia  | F1-Score  | ROC-AUC
+---------------------|-----------|-----------|----------
+Logistic Regression  |   91.10%  |   40.91%  |  88.12%
+Random Forest        |   95.47%  |   57.60%  |  88.39%
+XGBoost              |   95.81%  |   59.50%  |  89.15%  <- MELHOR
+
+================================================================================
+2. FEATURES MAIS IMPORTANTES
+================================================================================
+
+Rank | Feature                             | Importancia
+-----|-------------------------------------|-------------
+1    | Tipo de Contrato (categorizado)     |  8.31%
+2    | Cidade (categorizada)               |  7.80%
+3    | Contrato 24 Meses                   |  7.58%
+4    | Cidade: Ribeirao Preto              |  7.13%
+5    | Cidade: Campinas                    |  6.61%
+6    | Proporcao Conexoes Ativas           |  5.00%
+7    | Contrato 12 Meses                   |  4.22%
+8    | Situacao (Normal/Cortesia)          |  3.98%
+9    | Contrato 24 Meses Last Mile         |  3.86%
+10   | Cidade: Jundiai                     |  3.76%
+
+Insights:
+- Tipo de contrato e cidade sao os fatores mais determinantes
+- Clientes em Ribeirao Preto tem alto risco (confirmado)
+- Campinas tambem e relevante (volume grande)
+- Quantidade de conexoes influencia no churn
+
+================================================================================
+3. CLASSIFICACAO DE RISCO
+================================================================================
+
+Todos os 5.845 clientes foram classificados:
+
+Categoria    | Quantidade | % Total | Churn Real | Precisao
+-------------|------------|---------|------------|----------
+ALTO RISCO   |    291     |   5.0%  |   80.4%    | Excelente
+RISCO MEDIO  |    107     |   1.8%  |    0.0%    | - 
+BAIXO RISCO  |  5.447     |  93.2%  |    0.2%    | Excelente
+
+Clientes em ALTO RISCO que ainda nao churnaram: 57
+Valor mensal em risco: R$ 69.371,97
+
+================================================================================
+4. TOP 10 CLIENTES EM MAIOR RISCO (ACAO IMEDIATA)
+================================================================================
+
+Risco    | Cliente                               | Valor Mensal | Cidade
+---------|---------------------------------------|--------------|----------------
+99.8%    | SODEXO DO BRASIL COMERCIAL S.A.       |   R$ 549,09  | Sao Paulo
+99.6%    | EPI 360 INDUSTRIA, COMERCIO...        |   R$ 700,00  | Ribeirao Preto
+98.9%    | 55 TELECOM COMUNICACAO LTDA           | R$ 1.199,00  | Sao Paulo
+98.8%    | HIT TELECOMUNICACOES LTDA             |   R$ 306,83  | Sao Paulo
+98.3%    | COLORFLEX ESTAMPARIA LTDA             | R$ 1.053,20  | Nova Odessa
+98.0%    | Telefonica Brasil S.A.                |   R$ 498,18  | Sao Paulo
+97.2%    | ARTFIX INDUSTRIA GRAFICA LTDA         |   R$ 420,23  | Itupeva
+96.9%    | ASICS BRASIL DISTRIBUICAO...          | R$ 2.299,40  | Extrema
+96.4%    | SERVICO NACIONAL DE APRENDIZAGEM...   | R$ 2.090,00  | Santos
+96.3%    | 55 TELECOM COMUNICACAO LTDA           |   R$ 500,00  | Sao Paulo
+
+TOTAL EM RISCO (TOP 10): R$ 9.615,93 mensais
+
+================================================================================
+5. DISTRIBUICAO GEOGRAFICA DO RISCO
+================================================================================
+
+Cidade              | Clientes | Valor em Risco
+--------------------|----------|----------------
+Sao Paulo           |   15     |   R$ 13.114,40
+Jaguariuna          |    7     |   R$ 15.500,68
+Campinas            |    7     |   R$  2.659,46
+Santos              |    7     |   R$  7.219,54
+Rio Claro           |    3     |   R$  1.817,58
+Santana de Parnaiba |    2     |   R$  2.619,10
+Nova Odessa         |    2     |   R$  2.003,20
+Santa Barbara       |    2     |   R$  2.975,04
+
+Acoes Regionais Recomendadas:
+- SAO PAULO: Time dedicado de retencao (15 clientes criticos)
+- JAGUARIUNA: Investigar problema regional (7 clientes, valor alto)
+- SANTOS: Alto valor concentrado (R$ 7.2k)
+
+================================================================================
+6. ARQUIVOS GERADOS
+================================================================================
+
+MODELOS E CONFIGURACOES:
+- modelo_churn.pkl          : Modelo XGBoost treinado (usar para predicoes)
+- scaler.pkl                : Scaler para normalizacao de dados
+- features.json             : Lista de 45 features utilizadas
+
+DADOS E RESULTADOS:
+- clientes_com_score.csv    : Todos os 5.845 clientes com score de risco
+- clientes_alto_risco.csv   : 57 clientes em alto risco (prioridade)
+- feature_importance.csv    : Ranking de importancia das features
+
+RELATORIOS:
+- relatorio_modelo.json     : Metricas completas do modelo
+- relatorio_alto_risco.txt  : Detalhes dos clientes em alto risco
+- RESUMO_MODELO_CHURN.txt   : Este arquivo
+
+SCRIPTS:
+- consolidar_churn.py       : Script de consolidacao dos dados
+- modelo_churn_ml.py        : Script de treinamento do modelo
+- relatorio_alto_risco.py   : Script de geracao de relatorios
+
+================================================================================
+7. RECOMENDACOES DE ACao
+================================================================================
+
+PARA CLIENTES EM ALTO RISCO (57 clientes):
+------------------------------------------
+1. Contato prioritario dentro de 48h
+2. Oferta de desconto de 15-20% nos proximos 3 meses
+3. Visita tecnica gratuita para avaliacao
+4. Proposta de upgrade sem custo adicional
+5. Acompanhamento semanal do NOC
+
+PARA CLIENTES EM RISCO MEDIO (107 clientes):
+--------------------------------------------
+1. Email marketing com beneficios exclusivos
+2. Pesquisa de satisfacao
+3. Oferta de servicos adicionais com desconto
+
+PARA REGIOES CRITICAS:
+----------------------
+- RIBEIRAO PRETO: Investigar infraestrutura regional
+- SAO PAULO: Revisar SLA e atendimento
+- JAGUARIUNA: Analise de conectividade
+
+ACOES PREVENTIVAS:
+------------------
+1. Monitorar clientes com contratos 12-24 meses
+2. Oferecer renovacao antecipada com beneficios
+3. Criar programa de fidelidade para clientes com multiplas conexoes
+4. Implementar alerta automatico quando score > 70%
+
+================================================================================
+8. PROXIMOS PASSOS SUGERIDOS
+================================================================================
+
+CURTO PRAZO (1 semana):
+- Contatar os 10 clientes em maior risco
+- Verificar infrastrutura em Ribeirao Preto
+- Implementar monitoramento diario dos scores
+
+MEDIO PRAZO (1 mes):
+- Retreinar modelo com dados de Out-Dez/2025
+- Criar dashboard em tempo real
+- Implementar sistema de alertas automaticos
+
+LONGO PRAZO (3 meses):
+- Expandir modelo para prever quando (tempo) o churn ocorrera
+- Integrar com sistema de CRM para acoes automaticas
+- Criar modelo separado por regiao/tipo de cliente
+
+================================================================================
+CONTATO E SUPORTE
+================================================================================
+Para usar o modelo em novos dados:
+1. Carregar modelo_churn.pkl
+2. Preparar features conforme features.json
+3. Aplicar scaler.pkl
+4. Executar predict_proba()
+
+Exemplo de codigo disponivel em: usar_modelo.py
+
+================================================================================

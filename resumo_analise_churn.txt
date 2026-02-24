@@ -1,0 +1,142 @@
+================================================================================
+RESUMO EXECUTIVO - SISTEMA DE PREDICAO DE CHURN
+================================================================================
+Gerado em: Janeiro 2026
+
+1. BASE DE DADOS
+================================================================================
+- Total de contratos analisados: 5,845
+- Clientes unicos: 2,339
+- Clientes que cancelaram (CHURN=1): 247 (4.23%)
+- Clientes retidos (CHURN=0): 5,598 (95.77%)
+- Clientes com conexoes: 1,729 (29.6%)
+
+2. EVOLUCAO MENSAL DE CHURN (2025)
+================================================================================
+Mes          | Total  | Cancelados | Revertidos | Taxa Reversao
+-------------|--------|------------|------------|--------------
+JANEIRO      | 1,096  |    29      |    25      |   46.3%
+FEVEREIRO    |    51  |    24      |    20      |   45.5%
+MARCO        |    54  |    28      |    21      |   42.9%
+ABRIL        |    63  |    39      |    18      |   31.6%
+MAIO         |    80  |    34      |    19      |   35.8%
+JUNHO        |   151  |    96      |    26      |   21.3%
+JULHO        |    86  |    44      |    17      |   27.9%
+AGOSTO       |   118  |    64      |    30      |   31.9%
+SETEMBRO     |    90  |    37      |     9      |   19.6%
+OUTUBRO      |   107  |     0      |     0      |    0.0%
+NOVEMBRO     |   146  |     0      |     0      |    0.0%
+DEZEMBRO     |   116  |     0      |     0      |    0.0%
+
+TOTAL 2025: 580 cancelamentos/reversoes registrados
+
+3. PRINCIPAIS INSIGHTS
+================================================================================
+
+3.1 TAXA DE CHURN POR CIDADE (cidades com +50 contratos)
+-----------------------------------------------------------------------------
+- Ribeirao Preto:  79.5% (58/73 contratos)  <- REGIAO CRITICA
+- Sao Paulo:       22.4% (118/527 contratos)
+- Santos:          21.8% (12/55 contratos)
+- Itatiba:          2.8% (2/72 contratos)
+- Vinhedo:          1.6% (3/193 contratos)
+- Campinas:         1.4% (22/1,521 contratos) <- REGIAO MAIS ESTAVEL
+- Jundiai:          0.5% (3/571 contratos)
+- Piracicaba:       0.7% (2/281 contratos)
+
+3.2 TIPO DE CONTRATO MAIS VULNERAVEL
+-----------------------------------------------------------------------------
+- Contratos 12 meses Last Mile:     16.9% churn (14/83)
+- Contratos 12 meses normais:        8.4% churn (90/1,074)
+- Contratos 18 meses:                7.4% churn (9/122)
+- Contratos 24 meses:                5.7% churn (78/1,381)
+- Contratos 24 meses Last Mile:      3.6% churn (6/169)
+- Contratos 36 meses:                1.9% churn (39/2,055)
+
+3.3 PERFIL DO CLIENTE CHURNER vs RETIDO
+-----------------------------------------------------------------------------
+Metrica                    | Churners  | Retidos   | Diferenca
+---------------------------|-----------|-----------|------------
+Tempo medio na base (meses)|   32.0    |   28.9    |  +10.8%
+Valor mensal medio (R$)    |  866.36   |  807.84   |   +7.2%
+Quantidade de conexoes     |    3.89   |    2.47   |  +57.5%
+Proporcao conexoes ativas  |    0.47   |    0.29   |  +64.1%
+Possui conexao (%)         |   47%     |   29%     |  +63.8%
+
+OBSERVACAO INTERESSANTE:
+Clientes com MAIS conexoes tem MAIOR chance de churn. Isso pode indicar que:
+- Clientes maiores (com mais servicos) tem mais "peso" na decisao
+- Quando decidem cancelar, cancelam multiplos contratos simultaneamente
+- Podem ter maior exigencia de qualidade/SLA
+
+4. MOTIVOS DE CANCELAMENTO (TOP 5)
+================================================================================
+1. Insatisfacao com servico:      ~30% dos casos
+2. Encerramento das atividades:   ~10% dos casos
+3. Cliente final encerrou com     ~5% dos casos
+   operadora (revenda)
+4. Inadimplencia:                 ~5% dos casos
+5. Termino de contrato (60 meses):~3% dos casos
+
+5. ARQUIVOS GERADOS
+================================================================================
+1. dataset_churn_completo.csv     - Dados completos consolidados (5,845 regs)
+2. dataset_churn_modelagem.csv    - Dataset com features para ML (5,845 regs)
+3. resumo_churn_mensal.csv        - Resumo mensal de churn (12 meses)
+4. clientes_churn.csv             - Lista de 247 clientes que cancelaram
+5. consolidar_churn.py            - Script Python de consolidacao
+
+6. FEATURES PARA MODELAGEM DE MACHINE LEARNING
+================================================================================
+Target:
+  - CHURN (0 = retido, 1 = cancelou)
+
+Features Numericas:
+  - Tempo_Base_Meses: Tempo em meses desde o cadastro
+  - Valor_Mensal: Valor mensal do contrato (R$)
+  - Qtd_Conexoes: Quantidade de conexoes do cliente
+  - Conexoes_Ativas: Quantidade de conexoes ativas
+  - Prop_Conexoes_Ativas: Proporcao de conexoes ativas
+  - Tipo_Contrato_Cat: Tipo de contrato (codificado)
+  - Cidade_Cat: Cidade (codificada)
+  - Situacao_Bin: 1 = Normal, 0 = Cortesia
+  - Status_Aprovado: 1 = Aprovado, 0 = Outros
+  - Cancelamento_Previo: 1 = Ja cancelou antes, 0 = Nao
+
+7. RECOMENDACOES PARA PROXIMOS PASSOS
+================================================================================
+
+7.1 PREPARACAO DOS DADOS
+------------------------
+- Tratar desbalanceamento: usar SMOTE, undersampling ou class weights
+  (atual: 95.8% classe 0 vs 4.2% classe 1)
+- Normalizar features numericas (StandardScaler ou MinMaxScaler)
+- Codificar variaveis categoricas (OneHot para tipo de contrato)
+- Tratar missing values nas features
+
+7.2 MODELAGEM
+-------------
+- Algoritmos recomendados:
+  * Random Forest (boa interpretabilidade)
+  * XGBoost/LightGBM (alta performance)
+  * Logistic Regression (baseline)
+- Validacao cruzada estratificada ( StratifiedKFold)
+- Metricas: Precision, Recall, F1-score, ROC-AUC (focar em Recall)
+
+7.3 IMPLEMENTACAO
+-----------------
+- Criar pipeline de treinamento automatizado
+- Implementar sistema de scoring (0-100) de risco de churn
+- Definir thresholds para acoes preventivas:
+  * Alto risco (>70%): Acao imediata (contato direto)
+  * Medio risco (40-70%): Oferta de retencao
+  * Baixo risco (<40%): Monitoramento
+
+7.4 ACOES DE RETENCAO POR PERFIL
+---------------------------------
+- Ribeirao Preto/Sao Paulo: Investigar problemas regionais
+- Clientes com muitas conexoes: Oferta de desconto corporativo
+- Contratos 12 meses: Antecipar renovacao com beneficios
+- Clientes insatisfeitos: Protocolo de atendimento prioritario
+
+================================================================================

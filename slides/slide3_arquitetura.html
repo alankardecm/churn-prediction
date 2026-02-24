@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        html {
+            background: #ffffff;
+        }
+
+        body {
+            width: 720pt;
+            height: 405pt;
+            margin: 0;
+            padding: 0;
+            background: #F4F6F6;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: #1C2833;
+            padding: 20pt 40pt;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            font-size: 28pt;
+            margin: 0;
+        }
+
+        .content {
+            flex: 1;
+            padding: 30pt 40pt;
+        }
+
+        .flow {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25pt;
+        }
+
+        .box {
+            background: #ffffff;
+            border-radius: 8pt;
+            padding: 15pt 20pt;
+            text-align: center;
+            width: 140pt;
+            border: 2pt solid #E5E8E8;
+        }
+
+        .box h4 {
+            color: #1C2833;
+            font-size: 12pt;
+            margin: 0 0 5pt 0;
+        }
+
+        .box p {
+            color: #5D6D7E;
+            font-size: 10pt;
+            margin: 0;
+        }
+
+        .arrow {
+            color: #3498DB;
+            font-size: 24pt;
+            font-weight: bold;
+        }
+
+        .highlight {
+            border-color: #3498DB;
+            background: #EBF5FB;
+        }
+
+        .process-row {
+            display: flex;
+            gap: 20pt;
+            margin-top: 20pt;
+        }
+
+        .step {
+            flex: 1;
+            background: #ffffff;
+            border-radius: 8pt;
+            padding: 15pt;
+            border-top: 4pt solid #3498DB;
+        }
+
+        .step h3 {
+            color: #1C2833;
+            font-size: 14pt;
+            margin: 0 0 8pt 0;
+        }
+
+        .step p {
+            color: #5D6D7E;
+            font-size: 11pt;
+            margin: 0;
+            line-height: 1.3;
+        }
+
+        .step-num {
+            background: #3498DB;
+            color: #ffffff;
+            width: 24pt;
+            height: 24pt;
+            border-radius: 12pt;
+            font-size: 12pt;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10pt;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Arquitetura da Solução</h1>
+    </div>
+    <div class="content">
+        <div class="flow">
+            <div class="box">
+                <h4>Base Ativa</h4>
+                <p>5.845 contratos</p>
+            </div>
+            <p class="arrow">→</p>
+            <div class="box">
+                <h4>Consolidação</h4>
+                <p>Features calculadas</p>
+            </div>
+            <p class="arrow">→</p>
+            <div class="box highlight">
+                <h4>Scoring</h4>
+                <p>7 fatores de risco</p>
+            </div>
+            <p class="arrow">→</p>
+            <div class="box">
+                <h4>Dashboard</h4>
+                <p>Lista priorizada</p>
+            </div>
+        </div>
+        <div class="process-row">
+            <div class="step">
+                <p>1</p>
+                <h3>Coleta de Dados</h3>
+                <p>Integração com Base Ativa, Conexões e histórico de Churn 2025</p>
+            </div>
+            <div class="step">
+                <p>2</p>
+                <h3>Feature Engineering</h3>
+                <p>Cálculo de tempo_meses, dias_vencto, prazo, flags de tipo</p>
+            </div>
+            <div class="step">
+                <p>3</p>
+                <h3>Modelo de Scoring</h3>
+                <p>Score 0-100 baseado em vencimento, idade, valor, cidade, tipo</p>
+            </div>
+            <div class="step">
+                <p>4</p>
+                <h3>Priorização</h3>
+                <p>Classificação em Crítico, Alto, Médio, Baixo risco</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

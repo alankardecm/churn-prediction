@@ -1,0 +1,5 @@
+﻿nivel,nivel_nome,cor_hex,ordem,acao_recomendada,sla_dias
+1. CRITICO,Crítico,#FF4444,1,Contato imediato,1
+2. ALTO,Alto,#FF8C00,2,Contato em 7 dias,7
+3. MEDIO,Médio,#FFD700,3,Monitorar mensalmente,30
+4. BAIXO,Baixo,#4CAF50,4,Manutenção preventiva,90

@@ -1,0 +1,77 @@
+{
+  "total": 2537,
+  "motivos": {
+    "tipo_desconexão": {
+      "count": 2,
+      "pct": 0.08
+    }
+  },
+  "lastmile": {
+    "last_mille": {
+      "count": 2,
+      "pct": 0.08
+    }
+  },
+  "cidades": {
+    "Campinas": {
+      "ativos": 1521,
+      "peso": 7
+    },
+    "Valinhos": {
+      "ativos": 720,
+      "peso": 3
+    },
+    "JundiaÃ­": {
+      "ativos": 571,
+      "peso": 2
+    },
+    "SÃ£o Paulo": {
+      "ativos": 527,
+      "peso": 2
+    },
+    "Piracicaba": {
+      "ativos": 281,
+      "peso": 1
+    },
+    "Vinhedo": {
+      "ativos": 193,
+      "peso": 1
+    },
+    "SumarÃ©": {
+      "ativos": 188,
+      "peso": 1
+    },
+    "PaulÃ­nia": {
+      "ativos": 130,
+      "peso": 1
+    },
+    "Itupeva": {
+      "ativos": 121,
+      "peso": 1
+    },
+    "HortolÃ¢ndia": {
+      "ativos": 81,
+      "peso": 1
+    },
+    "Indaiatuba": {
+      "ativos": 77,
+      "peso": 1
+    },
+    "Barueri": {
+      "ativos": 73,
+      "peso": 1
+    },
+    "RibeirÃ£o Preto": {
+      "ativos": 73,
+      "peso": 1
+    },
+    "Itatiba": {
+      "ativos": 72,
+      "peso": 1
+    },
+    "Sorocaba": {
+      "ativos": 62,
+      "peso": 1
+    }
+  }
+}

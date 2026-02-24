@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        html {
+            background: #ffffff;
+        }
+
+        body {
+            width: 720pt;
+            height: 405pt;
+            margin: 0;
+            padding: 0;
+            background: #F4F6F6;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: #1C2833;
+            padding: 20pt 40pt;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            font-size: 28pt;
+            margin: 0;
+        }
+
+        .content {
+            flex: 1;
+            padding: 25pt 40pt;
+        }
+
+        .kpi-row {
+            display: flex;
+            gap: 20pt;
+            margin-bottom: 25pt;
+        }
+
+        .kpi {
+            flex: 1;
+            background: #ffffff;
+            border-radius: 8pt;
+            padding: 20pt;
+            text-align: center;
+            border-top: 5pt solid #3498DB;
+        }
+
+        .kpi h2 {
+            color: #1C2833;
+            font-size: 36pt;
+            margin: 0;
+        }
+
+        .kpi p {
+            color: #5D6D7E;
+            font-size: 12pt;
+            margin: 5pt 0 0 0;
+        }
+
+        .kpi.critical {
+            border-color: #DC2626;
+        }
+
+        .kpi.critical h2 {
+            color: #DC2626;
+        }
+
+        .kpi.high {
+            border-color: #F97316;
+        }
+
+        .kpi.high h2 {
+            color: #F97316;
+        }
+
+        .kpi.money {
+            border-color: #22C55E;
+        }
+
+        .kpi.money h2 {
+            color: #22C55E;
+            font-size: 28pt;
+        }
+
+        .table-container {
+            background: #ffffff;
+            border-radius: 8pt;
+            padding: 15pt;
+        }
+
+        .table-row {
+            display: flex;
+            padding: 10pt 15pt;
+            border-bottom: 1pt solid #E5E8E8;
+        }
+
+        .table-row.header {
+            background: #1C2833;
+            border-radius: 6pt 6pt 0 0;
+            border: none;
+        }
+
+        .table-row.header p {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .table-row p {
+            flex: 1;
+            margin: 0;
+            font-size: 11pt;
+            color: #34495E;
+        }
+
+        .badge {
+            background: #DC2626;
+            color: #ffffff;
+            padding: 3pt 8pt;
+            border-radius: 4pt;
+            font-size: 9pt;
+            font-weight: bold;
+        }
+
+        .badge.high {
+            background: #F97316;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Resultados - Clientes em Risco</h1>
+    </div>
+    <div class="content">
+        <div class="kpi-row">
+            <div class="kpi critical">
+                <h2>10</h2>
+                <p>Clientes Críticos</p>
+            </div>
+            <div class="kpi high">
+                <h2>130</h2>
+                <p>Alto Risco</p>
+            </div>
+            <div class="kpi">
+                <h2>140</h2>
+                <p>Total para Ação</p>
+            </div>
+            <div class="kpi money">
+                <h2>R$ 42.538</h2>
+                <p>MRR em Risco</p>
+            </div>
+        </div>
+        <div class="table-container">
+            <div class="table-row header">
+                <p>Cliente</p>
+                <p>Contrato</p>
+                <p>Valor</p>
+                <p>Score</p>
+                <p>Motivo</p>
+            </div>
+            <div class="table-row">
+                <p>ASSOCIACAO COMERCIAL</p>
+                <p>7853</p>
+                <p>R$ 0,00</p>
+                <p>71 CRÍTICO</p>
+                <p>Vencimento, Idade, Valor</p>
+            </div>
+            <div class="table-row">
+                <p>EMPRESA EXEMPLO 1</p>
+                <p>5421</p>
+                <p>R$ 350,00</p>
+                <p>65 CRÍTICO</p>
+                <p>Vencimento, Cidade</p>
+            </div>
+            <div class="table-row">
+                <p>EMPRESA EXEMPLO 2</p>
+                <p>6102</p>
+                <p>R$ 1.200,00</p>
+                <p>52 ALTO</p>
+                <p>Idade, Last Mile</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

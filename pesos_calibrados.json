@@ -1,0 +1,43 @@
+{
+  "cidade": {
+    "Campinas": 7,
+    "Valinhos": 3,
+    "JundiaÃ­": 2,
+    "SÃ£o Paulo": 2,
+    "Piracicaba": 1,
+    "Vinhedo": 1,
+    "SumarÃ©": 1,
+    "PaulÃ­nia": 1,
+    "Itupeva": 1,
+    "HortolÃ¢ndia": 1,
+    "Indaiatuba": 1,
+    "Barueri": 1,
+    "RibeirÃ£o Preto": 1,
+    "Itatiba": 1,
+    "Sorocaba": 1
+  },
+  "valor": {
+    "zero": 15,
+    "ate_500": 12,
+    "ate_1000": 8,
+    "ate_2000": 4,
+    "acima_2000": 0
+  },
+  "idade": {
+    "ate_3m": 20,
+    "ate_6m": 15,
+    "ate_12m": 10,
+    "ate_24m": 5,
+    "acima_24m": 0
+  },
+  "vencimento": {
+    "vencido": 25,
+    "ate_30d": 20,
+    "ate_60d": 15,
+    "ate_90d": 10,
+    "ate_180d": 5,
+    "acima_180d": 0
+  },
+  "last_mile": 10,
+  "contrato_curto": 8
+}

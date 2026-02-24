@@ -1,0 +1,46 @@
+feature,importance
+Tipo_Contrato_Cat,0.08307015
+Cidade_Cat,0.07800668
+Tipo_Contratos BRA (24 Meses),0.07580072
+Cidade_RibeirÃ£o Preto,0.07128638
+Cidade_Campinas,0.066107415
+Prop_Conexoes_Ativas,0.05001548
+Tipo_Contratos BRA (12 Meses),0.042209703
+Situacao_Bin,0.03980565
+Tipo_Contratos BRA (24 Meses) - Last Mile,0.038619153
+Cidade_JundiaÃ­,0.037611607
+Cidade_SumarÃ©,0.035314135
+Tipo_Contratos BRA (18 Meses),0.03263543
+Valor_por_Conexao,0.028406352
+Conexoes_Ativas,0.027334921
+Tipo_Contratos BRA (36 Meses),0.022838894
+Tipo_Contratos BRA (36 Meses) - Last Mile,0.02200521
+Qtd_Conexoes,0.021027396
+Cidade_Piracicaba,0.020857073
+Cidade_SÃ£o Paulo,0.019630423
+Status_Aprovado,0.019529385
+Cidade_Sorocaba,0.018413961
+Tempo_Base_Meses,0.015720204
+Cidade_Itupeva,0.014647475
+Possui_Conexao,0.012823493
+Valor_Mensal,0.012223204
+Cidade_PaulÃ­nia,0.0120842885
+Tipo_Contratos BRA (12 Meses) - Last Mile,0.011972754
+Cidade_Vinhedo,0.011443514
+Cidade_HortolÃ¢ndia,0.010241601
+Cidade_Indaiatuba,0.009607339
+Cidade_Monte Mor,0.007831276
+Cidade_Valinhos,0.007550195
+Cidade_Louveira,0.006232671
+Cidade_Itatiba,0.005615001
+Cidade_Colombo,0.0041999775
+Cidade_Santos,0.0038737264
+Cidade_Barueri,0.0020564287
+Tipo_Contratos BRA (48 Meses),0.0013507806
+Cancelamento_Previo,0.0
+Idade_Contrato_Anos,0.0
+Multiplas_Conexoes,0.0
+Valor_Alto,0.0
+Cidade_Americana,0.0
+Tipo_Contratos BRA (60 Meses),0.0
+Tipo_Contratos BRA Permuta - SMF (36 Meses),0.0

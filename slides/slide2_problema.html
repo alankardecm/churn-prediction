@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        html {
+            background: #ffffff;
+        }
+
+        body {
+            width: 720pt;
+            height: 405pt;
+            margin: 0;
+            padding: 0;
+            background: #F4F6F6;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: #1C2833;
+            padding: 20pt 40pt;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            font-size: 28pt;
+            margin: 0;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            padding: 30pt 40pt;
+            gap: 30pt;
+        }
+
+        .left {
+            flex: 1;
+        }
+
+        .right {
+            flex: 1;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 8pt;
+            padding: 20pt;
+            margin-bottom: 15pt;
+            border-left: 5pt solid #3498DB;
+        }
+
+        .card h3 {
+            color: #1C2833;
+            font-size: 16pt;
+            margin: 0 0 8pt 0;
+        }
+
+        .card p {
+            color: #5D6D7E;
+            font-size: 12pt;
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        .stat-card {
+            background: #3498DB;
+            border-radius: 8pt;
+            padding: 20pt;
+            text-align: center;
+            margin-bottom: 15pt;
+        }
+
+        .stat-card h2 {
+            color: #ffffff;
+            font-size: 36pt;
+            margin: 0;
+        }
+
+        .stat-card p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 12pt;
+            margin: 5pt 0 0 0;
+        }
+
+        .stat-small {
+            background: #2E4053;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>O Problema do Churn</h1>
+    </div>
+    <div class="content">
+        <div class="left">
+            <div class="card">
+                <h3>Perda de Receita</h3>
+                <p>Clientes que cancelam representam perda direta de MRR e custo elevado de aquisição de novos clientes.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Falta de Visibilidade</h3>
+                <p>Sem um sistema preditivo, cancelamentos são detectados apenas quando já ocorreram.</p>
+            </div>
+            <div class="card">
+                <h3>Ação Reativa</h3>
+                <p>Equipes comerciais atuam de forma reativa, sem priorização baseada em risco.</p>
+            </div>
+        </div>
+        <div class="right">
+            <div class="stat-card">
+                <h2>2.483</h2>
+                <p>Churns em 2025</p>
+            </div>
+            <div class="stat-card stat-small">
+                <h2>5.845</h2>
+                <p>Contratos Ativos</p>
+            </div>
+            <div class="stat-card stat-small">
+                <h2>~42%</h2>
+                <p>Taxa de Churn</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
